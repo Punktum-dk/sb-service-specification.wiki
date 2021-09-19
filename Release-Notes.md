@@ -10,9 +10,9 @@ Secondarily the release introduces a new process for changing name servers for a
 
 More specific details are listed below.
 
-- New feature to generate an authorization code to authorize a change of registrar, meaning that the registrant and domain name and potential nameservers are transferred to the registrar provided with the authorization information
+- New feature to generate an authorization code to authorize a change of registrar, meaning that the registrant and domain name and potential nameservers are transferred to the registrar provided with the authorization information, see the [SB service specification](https://github.com/DK-Hostmaster/sb-service-specification#authorise-change-registrar)
 
-- New feature to generate an authorization code to authorize a change of name servers, meaning that the registrant, proxy and existing name server administrators can authorize a change of name servers, to be completed by another name server administrator via use of the authorization
+- New feature to generate an authorization code to authorize a change of name servers, meaning that the registrant, proxy and existing name server administrators can authorize a change of name servers, to be completed by another name server administrator via use of the authorization, see the [SB service specification](https://github.com/DK-Hostmaster/sb-service-specification#authorise-change-name-servers)
 
 - New feature to change the choice of administrative model from registrar managed to registrant managed
 

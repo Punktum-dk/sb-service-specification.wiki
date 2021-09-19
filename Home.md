@@ -7,4 +7,4 @@ This Wiki is aimed at supporting the Self-service Portal specification, especial
 | WHOIS           | Production    | Sandbox       |
 | --------------- | ------------- | ------------- |
 | Service version | [5.0.0](https://github.com/DK-Hostmaster/sb-service-specification/wiki/Release-Notes#release-500-of-the-self-service-portal-sb) | N/A |
-| Specification revision | [5.0](https://github.com/DK-Hostmaster/sb-service-specification) _draft_ | N/A |
+| Specification revision | [5.0](https://github.com/DK-Hostmaster/sb-service-specification/tree/5.0) | N/A |
