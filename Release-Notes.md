@@ -21,3 +21,7 @@ More specific details are listed below.
 - Removal of the DNSSEC switch to enable and disable DNSSEC. This is now handled implicitly by the precence of DSRECORDs, see above
 
 - Manual renewal is introduced as a feature, it can be used to extend the period of the domain name manually with an interval of 1 year from 1 to 10 years
+
+- For automatic renewal the period can also be extended with the same values as for manual renewal, so the period for a given domain name can be set with a period of 1 to 10 years
+
+- The release also introduces automatic payment via credit card, which supplements the existing automatic payment option of BetalingsService (BS)
