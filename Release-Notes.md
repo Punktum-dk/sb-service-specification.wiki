@@ -35,3 +35,9 @@ More specific details are listed below.
 - The process for changing period for a domain name as billing contact, no longer requires the acknowledgement of the proxy or registrant
 
 - The ID-control requirement has been cemented in more business procesess, so for a domain name where the registrant has not met ID-control requirements, it is not possible to:
+
+  - Change registrar
+  - Change billing
+  - Change admin/proxy
+  - Restore domain
+  - Change registrant (owner change)
