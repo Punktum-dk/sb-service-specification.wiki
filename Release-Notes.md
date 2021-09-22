@@ -2,6 +2,12 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.0.1 of the Self-service Portal (SB)
+
+This is a bug fix release.
+
+It addresses an issue where changing the proxy/admin role on a domain name it would fail
+
 # Release 5.0.0 of the Self-service Portal (SB)
 
 This major release primarily introduces support for registrar/registrant management model. The article "[New basis for collaboration between registrars and DK Hostmaster](https://www.dk-hostmaster.dk/en/new-basis-collaboration-between-registrars-and-dk-hostmaster)" outlines the overall concept.
@@ -25,3 +31,7 @@ More specific details are listed below.
 - For automatic renewal the period can also be extended with the same values as for manual renewal, so the period for a given domain name can be set with a period of 1 to 10 years
 
 - The release also introduces automatic payment via credit card, which supplements the existing automatic payment option of BetalingsService (BS)
+
+- The process for changing period for a domain name as billing contact, no longer requires the acknowledgement of the proxy or registrant
+
+- The ID-control requirement has been cemented in more business procesess, so for a domain name where the registrant has not met ID-control requirements, it is not possible to:
