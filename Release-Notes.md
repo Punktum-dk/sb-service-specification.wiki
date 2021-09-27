@@ -2,6 +2,12 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.0.2 of the Self-service Portal (SB)
+
+- Default text for empty descriptions in invoice payment, this is due to legacy data being migrated
+- Corrected minor issue in customer creation for waiting list acquisition
+- Removal of obsolete e-mail adresses from UI
+
 # Release 5.0.1 of the Self-service Portal (SB)
 
 This is a bug fix release.
