@@ -6,7 +6,7 @@ Historic releases will not be added at this time.
 
 - Default text for empty descriptions in invoice payment, this is due to legacy data being migrated
 - Corrected minor issue in customer creation for waiting list acquisition
-- Removal of obsolete e-mail adresses from UI
+- Removal of obsolete e-mail addresses from UI
 
 # Release 5.0.1 of the Self-service Portal (SB)
 
