@@ -2,6 +2,26 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.1.0 of the Self-service Portal (SB)
+
+This is the first feature relase of the 5.0.X version of the Self-service portal.
+
+The release contains a single new, but old feature and several bug fixes.
+
+The feature is the reinstating of the change of name servers for registrants. The feature is the first deliverable in a set of features for reinstating of the previous change of name servers process.
+
+The Self-service portal specification has been updated with documentation on this improvement.
+
+The contained bug fixes are listed here:
+
+- Removed of registrar account details displayed in the self-service portal to registrants under registrar management. More improvements will follow up on this adjustment
+- Adjustment to salesorder handling for restoration via invoice payment, which would result in an error
+- Fix to change of ownership using handle for registrant handled domain names, the operation would result in error only making it possible to initiate the change of ownership specifying the recipient's email address
+- Adjustment to risk assessment API use for change of ownership, which would result in false positives. All relevant requests have been evaluated manually and all look good
+- Fix to restoration receipt now showing correct sum instead of 0
+- Fix to anonymous creation of name server, which would error, not making it possible to create a new name server as a new user wanting to become a name server administrator
+- Added missing text to error message in relation to automatic credit card payment subscription process
+
 # Release 5.0.2 of the Self-service Portal (SB)
 
 - Default text for empty descriptions in invoice payment, this is due to legacy data being migrated
