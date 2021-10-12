@@ -2,6 +2,14 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.1.1 of the Self-service Portal (SB)
+
+This is a minor bug fix release
+
+- Phone number was output twice on a receipt
+
+- An interaction with an internal API was adjusted to conform with contract
+ 
 # Release 5.1.0 of the Self-service Portal (SB)
 
 This is the first feature relase of the 5.0.X version of the Self-service portal.
