@@ -2,6 +2,18 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.1.3 of the Self-service Portal (SB)
+
+This is a minor bug fix release
+
+- Encapsulating nn internal error, which was exposed publicly when attempting to pay an open invoice as a registrar
+
+- Correction to internal process for enforcing owner change, where the resolution of the roles related to the domain name, was not handled
+
+- Added some internal logging for the process for requesting ower change 
+
+- Added some missing error messages
+
 # Release 5.1.2 of the Self-service Portal (SB)
 
 This is a minor bug fix release
