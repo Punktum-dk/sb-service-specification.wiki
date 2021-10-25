@@ -10,7 +10,7 @@ This is a minor bug fix release
 
 - Correction to internal process for enforcing owner change, where the resolution of the roles related to the domain name, was not handled
 
-- Added some internal logging for the process for requesting ower change 
+- Added some internal logging for the process for requesting ower change
 
 - Added some missing error messages
 
