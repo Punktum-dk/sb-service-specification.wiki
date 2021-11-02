@@ -2,9 +2,19 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.1.4 of the Self-service Portal (SB)
+
+This is a minor bug fix release, it addresses:
+
+- An issue where addition of DSRECORDs would loose the authenticated session and fail. This is listed on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" as \#9943
+
+- Missing error handling for an internal process for change of ownership, initiated by DK Hostmaster
+
+- Listing of phonenumber on a receipt page for non-Danish users in the change of ownership wizard
+
 # Release 5.1.3 of the Self-service Portal (SB)
 
-This is a minor bug fix release
+This is a minor bug fix release, it addresses:
 
 - Encapsulating nn internal error, which was exposed publicly when attempting to pay an open invoice as a registrar
 
@@ -16,13 +26,13 @@ This is a minor bug fix release
 
 # Release 5.1.2 of the Self-service Portal (SB)
 
-This is a minor bug fix release
+This is a minor bug fix release, it addresses:
 
 - A newly generated temporary password was missing in the email sent to a cloned registrant, generated via the transfer/withdraw (change of registrar) operations
 
 # Release 5.1.1 of the Self-service Portal (SB)
 
-This is a minor bug fix release
+This is a minor bug fix release, it addresses:
 
 - Phone number was output twice on a receipt
 
