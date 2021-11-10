@@ -2,6 +2,14 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.1.5 of the Self-service Portal (SB)
+
+This is a minor bug fix release, it addresses:
+
+- Retrieval of DSRECORDs would fail and DSRECORDs retrieved would not be associated with the domain name
+
+- A minor cosmetic correction, where a feature had not been relabelled, using the term transfer in a too general way
+
 # Release 5.1.4 of the Self-service Portal (SB)
 
 This is a minor bug fix release, it addresses:
