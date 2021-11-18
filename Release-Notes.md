@@ -2,6 +2,20 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.1.6 of the Self-service Portal (SB)
+
+This is a minor bug fix / maintenance /feature release, it addresses:
+
+- Addressed issue with change of registrar for registrants, where an internal error exception would be raised
+
+- Closing down for the ability to change name servers, which are not marked as active
+
+- Addition of new feature box for automatic payment via BetalingsService
+
+- Update to internal dependency for parameter validation
+
+- Implementation of back-off from action requests (requests to end-users), which are not ready for processing
+
 # Release 5.1.5 of the Self-service Portal (SB)
 
 This is a minor bug fix release, it addresses:
