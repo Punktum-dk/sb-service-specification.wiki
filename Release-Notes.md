@@ -2,9 +2,17 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.1.7 of the Self-service Portal (SB)
+
+This is a minor bug fix release, it addresses:
+
+- Correction to TLD handling where some TLDs where not recognized
+
+- Disabling of deselection of BetalingService as payment setting, the enablement of this payment method has to be enabled via own bank or similar
+
 # Release 5.1.6 of the Self-service Portal (SB)
 
-This is a minor bug fix / maintenance /feature release, it addresses:
+This is a minor bug fix / maintenance / feature release, it addresses:
 
 - Addressed issue with change of registrar for registrants, where an internal error exception would be raised
 
