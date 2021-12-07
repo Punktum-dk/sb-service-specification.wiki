@@ -2,6 +2,18 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.2.0 of the Self-service Portal (SB)
+
+A feature and bug fix release
+
+- We have addressed the issue of the expiry dates being dependent on the status of the underlying financial transactions. The expiry dates are now updated only when the period is changed by renewals or cancellations. This addresses the issue on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" listed identified as \#9902
+
+- We have improved the authorization token format. This addresses [the related issue listed on our roadmap](https://github.com/DK-Hostmaster/Roadmap/issues/40). The format and feature has been added to the [Self-service specifcation version 5.2](https://github.com/DK-Hostmaster/sb-service-specification/tree/5.2). Do note the implemenation is backwards compatible so already issued and active authorizations are still supported
+
+- We have corrected an issue where it was possible to specify a change of name servers to inactive name servers
+
+- Correction to a minor bug where the domain name detail view would render and error message indicating an unknown error
+
 # Release 5.1.7 of the Self-service Portal (SB)
 
 This is a minor bug fix release, it addresses:
