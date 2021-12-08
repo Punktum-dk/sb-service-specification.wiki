@@ -8,7 +8,7 @@ A feature and bug fix release
 
 - We have addressed the issue of the expiry dates being dependent on the status of the underlying financial transactions. The expiry dates are now updated only when the period is changed by renewals or cancellations. This addresses the issue on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" listed identified as \#9902
 
-- We have improved the authorization token format. This addresses [the related issue listed on our roadmap](https://github.com/DK-Hostmaster/Roadmap/issues/40). The format and feature has been added to the [Self-service specifcation version 5.2](https://github.com/DK-Hostmaster/sb-service-specification/tree/5.2). Do note the implemenation is backwards compatible so already issued and active authorizations are still supported
+- We have improved the authorization token format. This addresses [the related issue listed on our roadmap](https://github.com/DK-Hostmaster/Roadmap/issues/40). The format and feature has been added to the [Self-service specifcation version 5.2](https://github.com/DK-Hostmaster/sb-service-specification/tree/5.2). Do note the implementation is backwards compatible so already issued and active authorizations are still supported
 
 - We have corrected an issue where it was possible to specify a change of name servers to inactive name servers
 
