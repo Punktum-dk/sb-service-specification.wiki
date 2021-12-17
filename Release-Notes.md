@@ -2,6 +2,18 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.2.1 of the Self-service Portal (SB)
+
+This is a minor bug fix release, it addresses:
+
+- Correction to handling references from invoice related communication
+
+- Implementation of prohibition of ability to receive change of ownership requests to users, which are already linked to a registrar account. This is one of the first steps to eliminate the registrant role in the registrar portal. The recommendation is to have users with the registrant role under registrar management
+
+- Improvement to error handling in relation to change of name servers for name servers which are not active
+
+- Some minor internal bug fixes
+
 # Release 5.2.0 of the Self-service Portal (SB)
 
 A feature and bug fix release
