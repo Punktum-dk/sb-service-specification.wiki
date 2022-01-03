@@ -2,6 +2,13 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.2.2 of the Self-service Portal (SB)
+
+This is a minor bug fix release, it addresses:
+
+- Online payment handling related to invoices and transfers
+
+
 # Release 5.2.1 of the Self-service Portal (SB)
 
 This is a minor bug fix release, it addresses:
