@@ -2,6 +2,16 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.3.0 of the Self-service Portal (SB)
+
+This is a minor feature release containing:
+
+- General updates and consolidation of the FAQ section
+- Prerequisites for extended EPP poll messaging
+- Correction of error when generating auth token for redelegation on VID domains
+- Correction of error when creating Danish user for domain transfer
+- Various minor layout and error corrections  
+
 # Release 5.2.2 of the Self-service Portal (SB)
 
 This is a minor bug fix release, it addresses:
