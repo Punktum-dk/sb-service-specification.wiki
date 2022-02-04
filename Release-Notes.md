@@ -2,6 +2,14 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 Historic releases will not be added at this time.
 
+# Release 5.4.0 of the Self-service Portal (SB)
+
+This is a minor feature release containing:
+
+- Do not issue accept role request for NSA already linked to registrar group
+- Correction of file handling when downloading invoices
+- Various minor layout and error corrections  
+
 # Release 5.3.0 of the Self-service Portal (SB)
 
 This is a minor feature release containing:
