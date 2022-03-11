@@ -1,6 +1,12 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
-Historic releases will not be added at this time.
+# Release 5.5.0 of the Self-service Portal (SB)
+
+- Required changes to support upgraded database infrastructure
+- Registrar not receiving notification when removed as payer from domain
+- Corrections to DSRECORD handling on VID domains
+- Remove display of option for internal redelegation when not allowed
+- Various minor layout and error corrections
 
 # Release 5.4.0 of the Self-service Portal (SB)
 
