@@ -1,5 +1,11 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
+# Release 5.6.0 og the Self-service Portal (SB)
+
+- Upgrades to support new database infrastructure
+- Access to legacy invoice documents
+- Various minor layout and error corrections
+
 # Release 5.5.0 of the Self-service Portal (SB)
 
 - Required changes to support upgraded database infrastructure
