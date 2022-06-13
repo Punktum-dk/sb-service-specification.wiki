@@ -1,7 +1,11 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
+# Release 5.8.0 of the Self-service Portal (SB)
+- Un-activated domains are spooled to zone prior to deletion. When un-activated domains are marked for deletion, they are wrongfully being made available in zone [known issues #10519]
+- Various minor layout and error corrections
+
 # Release 5.7.0 of the Self-service Portal (SB)
-- Introducing integration of the eIDAS infrastructure for registrant services. This is a joint project between four european ccTLD registries. Read more about this joint project here https://regeid.eu/
+- Introducing integration of the eIDAS infrastructure for registrant services. This is a joint project between four European ccTLD registries. Read more about this joint project here https://regeid.eu/
 - Performance improvements related to DSRECORD operations
 - Performance improvements related to redelegation operations 
 - Various minor layout and error corrections
