@@ -1,19 +1,19 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
-# Release 5.7.0 og the Self-service Portal (SB)
+# Release 5.7.0 of the Self-service Portal (SB)
 - Introducing integration of the eIDAS infrastructure for registrant services. This is a joint project between four european ccTLD registries. Read more about this joint project here https://regeid.eu/
 - Performance improvements related to DSRECORD operations
 - Performance improvements related to redelegation operations 
 - Various minor layout and error corrections
 
-# Release 5.6.2 og the Self-service Portal (SB)
+# Release 5.6.2 of the Self-service Portal (SB)
 - Correction of error regarding CPR validation of registrant names containing special character (SB)
 - Various minor layout and error corrections
 
-# Release 5.6.1 og the Self-service Portal (SB)
+# Release 5.6.1 of the Self-service Portal (SB)
 - Performance optimization to domain overview/landing page generation
 
-# Release 5.6.0 og the Self-service Portal (SB)
+# Release 5.6.0 of the Self-service Portal (SB)
 
 - Upgrades to support new database infrastructure
 - Access to legacy invoice documents
