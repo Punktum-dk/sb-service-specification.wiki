@@ -1,5 +1,10 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
+# Release 5.9.1 of the Self-service Portal (SB)
+- Missing receipt after completion of external redelegation [known issue #1936]
+- Error correct to ID control process using NemID
+- Various minor layout and error corrections
+
 # Release 5.9.0 of the Self-service Portal (SB)
 - ID control failing for new users 
 - Corrections to EU eID login process
