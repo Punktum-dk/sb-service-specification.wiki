@@ -1,45 +1,53 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
-# Release 5.10.0 of the Self-service Portal (SB)
+# PLANNED
+## Release 5.11.0 of the Self-Service Portal (SB]
+- Support input and validation of EAN number during client creation
+- Fix domain name missing from ID control email reminder [known issue #2085]
+- Various minor layout and bug fixes
+
+# COMPLETED
+
+## Release 5.10.0 of the Self-service Portal (SB)
 - Improvements related to domain restore
 - Using external source for validation of EAN number
 - Various minor layout and error corrections
 
-# Release 5.9.1 of the Self-service Portal (SB)
+## Release 5.9.1 of the Self-service Portal (SB)
 - Missing receipt after completion of external redelegation [known issue #1936]
 - Error correct to ID control process using NemID
 - Various minor layout and error corrections
 
-# Release 5.9.0 of the Self-service Portal (SB)
+## Release 5.9.0 of the Self-service Portal (SB)
 - ID control failing for new users 
 - Corrections to EU eID login process
 - Failure when accepting payer role on waiting list 
 - Various minor layout and error corrections
 
-# Release 5.8.0 of the Self-service Portal (SB)
+## Release 5.8.0 of the Self-service Portal (SB)
 - Un-activated domains are spooled to zone prior to deletion. When un-activated domains are marked for deletion, they are wrongfully being made available in zone [known issues #10519]
 - Various minor layout and error corrections
 
-# Release 5.7.0 of the Self-service Portal (SB)
+## Release 5.7.0 of the Self-service Portal (SB)
 - Introducing integration of the eIDAS infrastructure for registrant services. This is a joint project between four European ccTLD registries. Read more about this joint project here https://regeid.eu/
 - Performance improvements related to DSRECORD operations
 - Performance improvements related to redelegation operations 
 - Various minor layout and error corrections
 
-# Release 5.6.2 of the Self-service Portal (SB)
+## Release 5.6.2 of the Self-service Portal (SB)
 - Correction of error regarding CPR validation of registrant names containing special character (SB)
 - Various minor layout and error corrections
 
-# Release 5.6.1 of the Self-service Portal (SB)
+## Release 5.6.1 of the Self-service Portal (SB)
 - Performance optimization to domain overview/landing page generation
 
-# Release 5.6.0 of the Self-service Portal (SB)
+## Release 5.6.0 of the Self-service Portal (SB)
 
 - Upgrades to support new database infrastructure
 - Access to legacy invoice documents
 - Various minor layout and error corrections
 
-# Release 5.5.0 of the Self-service Portal (SB)
+## Release 5.5.0 of the Self-service Portal (SB)
 
 - Required changes to support upgraded database infrastructure
 - Registrar not receiving notification when removed as payer from domain
@@ -47,7 +55,7 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 - Remove display of option for internal redelegation when not allowed
 - Various minor layout and error corrections
 
-# Release 5.4.0 of the Self-service Portal (SB)
+## Release 5.4.0 of the Self-service Portal (SB)
 
 This is a minor feature release containing:
 
@@ -55,7 +63,7 @@ This is a minor feature release containing:
 - Correction of file handling when downloading invoices
 - Various minor layout and error corrections  
 
-# Release 5.3.0 of the Self-service Portal (SB)
+## Release 5.3.0 of the Self-service Portal (SB)
 
 This is a minor feature release containing:
 
@@ -65,14 +73,14 @@ This is a minor feature release containing:
 - Correction of error when creating Danish user for domain transfer
 - Various minor layout and error corrections  
 
-# Release 5.2.2 of the Self-service Portal (SB)
+## Release 5.2.2 of the Self-service Portal (SB)
 
 This is a minor bug fix release, it addresses:
 
 - Online payment handling related to invoices and transfers
 
 
-# Release 5.2.1 of the Self-service Portal (SB)
+## Release 5.2.1 of the Self-service Portal (SB)
 
 This is a minor bug fix release, it addresses:
 
@@ -84,8 +92,7 @@ This is a minor bug fix release, it addresses:
 
 - Some minor internal bug fixes
 
-# Release 5.2.0 of the Self-service Portal (SB)
-
+## Release 5.2.0 of the Self-service Portal (SB)
 A feature and bug fix release
 
 - We have addressed the issue of the expiry dates being dependent on the status of the underlying financial transactions. The expiry dates are now updated only when the period is changed by renewals or cancellations. This addresses the issue on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" listed identified as \#9902
@@ -96,16 +103,14 @@ A feature and bug fix release
 
 - Correction to a minor bug where the domain name detail view would render and error message indicating an unknown error
 
-# Release 5.1.7 of the Self-service Portal (SB)
-
+## Release 5.1.7 of the Self-service Portal (SB)
 This is a minor bug fix release, it addresses:
 
 - Correction to TLD handling where some TLDs where not recognized
 
 - Disabling of deselection of BetalingService as payment setting, the enablement of this payment method has to be enabled via own bank or similar
 
-# Release 5.1.6 of the Self-service Portal (SB)
-
+## Release 5.1.6 of the Self-service Portal (SB)
 This is a minor bug fix / maintenance / feature release, it addresses:
 
 - Addressed issue with change of registrar for registrants, where an internal error exception would be raised
@@ -118,16 +123,14 @@ This is a minor bug fix / maintenance / feature release, it addresses:
 
 - Implementation of back-off from action requests (requests to end-users), which are not ready for processing
 
-# Release 5.1.5 of the Self-service Portal (SB)
-
+## Release 5.1.5 of the Self-service Portal (SB)
 This is a minor bug fix release, it addresses:
 
 - Retrieval of DSRECORDs would fail and DSRECORDs retrieved would not be associated with the domain name
 
 - A minor cosmetic correction, where a feature had not been relabelled, using the term transfer in a too general way
 
-# Release 5.1.4 of the Self-service Portal (SB)
-
+## Release 5.1.4 of the Self-service Portal (SB)
 This is a minor bug fix release, it addresses:
 
 - An issue where addition of DSRECORDs would loose the authenticated session and fail. This is listed on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" as \#9943
@@ -136,8 +139,7 @@ This is a minor bug fix release, it addresses:
 
 - Listing of phonenumber on a receipt page for non-Danish users in the change of ownership wizard
 
-# Release 5.1.3 of the Self-service Portal (SB)
-
+## Release 5.1.3 of the Self-service Portal (SB)
 This is a minor bug fix release, it addresses:
 
 - Encapsulating nn internal error, which was exposed publicly when attempting to pay an open invoice as a registrar
@@ -148,22 +150,19 @@ This is a minor bug fix release, it addresses:
 
 - Added some missing error messages
 
-# Release 5.1.2 of the Self-service Portal (SB)
-
+## Release 5.1.2 of the Self-service Portal (SB)
 This is a minor bug fix release, it addresses:
 
 - A newly generated temporary password was missing in the email sent to a cloned registrant, generated via the transfer/withdraw (change of registrar) operations
 
-# Release 5.1.1 of the Self-service Portal (SB)
-
+## Release 5.1.1 of the Self-service Portal (SB)
 This is a minor bug fix release, it addresses:
 
 - Phone number was output twice on a receipt
 
 - An interaction with an internal API was adjusted to conform with contract
 
-# Release 5.1.0 of the Self-service Portal (SB)
-
+## Release 5.1.0 of the Self-service Portal (SB)
 This is the first feature relase of the 5.0.X version of the Self-service portal.
 
 The release contains a single new, but old feature and several bug fixes.
@@ -182,20 +181,17 @@ The contained bug fixes are listed here:
 - Fix to anonymous creation of name server, which would error, not making it possible to create a new name server as a new user wanting to become a name server administrator
 - Added missing text to error message in relation to automatic credit card payment subscription process
 
-# Release 5.0.2 of the Self-service Portal (SB)
-
+## Release 5.0.2 of the Self-service Portal (SB)
 - Default text for empty descriptions in invoice payment, this is due to legacy data being migrated
 - Corrected minor issue in customer creation for waiting list acquisition
 - Removal of obsolete e-mail addresses from UI
 
-# Release 5.0.1 of the Self-service Portal (SB)
-
+## Release 5.0.1 of the Self-service Portal (SB)
 This is a bug fix release.
 
 It addresses an issue where changing the proxy/admin role on a domain name it would fail
 
-# Release 5.0.0 of the Self-service Portal (SB)
-
+## Release 5.0.0 of the Self-service Portal (SB)
 This major release primarily introduces support for registrar/registrant management model. The article "[New basis for collaboration between registrars and DK Hostmaster](https://www.dk-hostmaster.dk/en/new-basis-collaboration-between-registrars-and-dk-hostmaster)" outlines the overall concept.
 
 Secondarily the release introduces a new process for changing name servers for a domain name registered with the DK Hostmaster registry.
