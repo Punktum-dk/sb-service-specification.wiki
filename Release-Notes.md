@@ -8,6 +8,22 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 
 # COMPLETED
 
+## Release 5.10.4 of the Self-service Portal (SB)
+- Correction to restore suspended domain workflow
+- Correction to internal payment handling workflow
+- Various minor layout and error corrections
+
+## Release 5.10.3 of the Self-service Portal (SB)
+- Correction to NemID handling
+- Correction to internal payment handling workflow
+- Various minor layout and error corrections
+
+## Release 5.10.2 of the Self-service Portal (SB)
+- Correction to internal payment handling workflow
+
+## Release 5.10.1 of the Self-service Portal (SB)
+- Correction to restore suspended domain workflow
+
 ## Release 5.10.0 of the Self-service Portal (SB)
 - Improvements related to domain restore
 - Using external source for validation of EAN number
