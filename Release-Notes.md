@@ -1,12 +1,16 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
 # PLANNED
-## Release 5.11.0 of the Self-Service Portal (SB]
-- Support input and validation of EAN number during client creation
-- Fix domain name missing from ID control email reminder [known issue #2085]
+
+## Release 5.11.1 of the Self-Service Portal (SB]
+- Internal workflow improvements
 - Various minor layout and bug fixes
 
 # COMPLETED
+
+## Release 5.11.0 of the Self-Service Portal (SB]
+- Support input and validation of EAN number during client creation
+- Various minor layout and bug fixes
 
 ## Release 5.10.4 of the Self-service Portal (SB)
 - Correction to restore suspended domain workflow
