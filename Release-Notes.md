@@ -1,6 +1,6 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
-# COMPLETED
+# PLANNED
 
 ## Release 5.12.0 of the Self-Service Portal (SB)
 ### Features
@@ -8,6 +8,8 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 ### Bug fixes
 - Known issue 2085: Domain name missing from ID control email reminder
 - Various minor layout and bug fixes
+
+# COMPLETED
 
 ## Release 5.11.1 of the Self-Service Portal (SB)
 - Internal workflow improvements
