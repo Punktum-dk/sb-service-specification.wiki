@@ -1,6 +1,18 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
-# PLANNED
+## Release 5.13.0 of the Self-Service Portal (SB)
+### Features
+• Enable login and ID control using "MitID Privat" for Danish private users. NemID will still be available as secondary option for all existing users, whereas new private users only will be abile to complete the required ID control using MitID. Login and ID control for companies and organizations using "MitID Erhverv" are currently not supported, but expected to be made available during Q2 2023.
+• Remove possibility to choose invoicing by paper
+• Security feature adjustments for Firefox browsers
+• Enable invoice document download in bulk
+### Big fixes
+• Corrected VAT calculation during change of ownership for companies
+• Remove incorrect display of pending waiting list requests
+• Portal users with payer role unable to update prepaid account notification thresholds
+• Error when attempting to perform payments to prepaid account
+• Remove links for editing registar handled users
+• Minor error and layout corrections
 
 ## Release 5.12.0 of the Self-Service Portal (SB)
 ### Features
@@ -8,8 +20,6 @@ These are the release notes for the DK Hostmaster Self-service Portal (SB), they
 ### Bug fixes
 - Known issue 2085: Domain name missing from ID control email reminder
 - Various minor layout and bug fixes
-
-# COMPLETED
 
 ## Release 5.11.1 of the Self-Service Portal (SB)
 - Internal workflow improvements
