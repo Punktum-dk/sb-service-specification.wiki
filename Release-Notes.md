@@ -1,5 +1,11 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
+## Release 5.13.2 of the Self-Service Portal (SB)
+###Bug fixes
+* Correction of bugs and general improvements of domain restore flow
+* Corrected bug related to VAT handling of foreign companies
+* Minor error and layout corrections
+
 ## Release 5.13.0 of the Self-Service Portal (SB)
 ### Features
 * Enable login and ID control using "MitID Privat" for Danish private users. NemID will still be available as secondary option for all existing users, whereas new private users only will be abile to complete the required ID control using MitID. Login and ID control for companies and organizations using "MitID Erhverv" are currently not supported, but expected to be made available during Q2 2023.
