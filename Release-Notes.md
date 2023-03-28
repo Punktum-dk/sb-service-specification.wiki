@@ -1,5 +1,11 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
+## Release 5.14.0 of the Self-Service Portal (SB)
+### Bug fixes
+* Corrections to ID control process flows
+* Corrections to payment handling
+* Various minor error and layout corrections
+
 ## Release 5.13.2 of the Self-Service Portal (SB)
 ### Bug fixes
 * Correction of bugs and general improvements of domain restore flow
