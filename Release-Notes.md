@@ -1,6 +1,7 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
 ## Release 5.16.0 of the Self-Service Portal (SB)
+### Features
 * Enable "MitID Erhverv" eID login for and ID control of Danish business users
 ### Bug fixes
 * Corrections to eID control for private users with name- and address protection in Danish civil person registry (CPR)
