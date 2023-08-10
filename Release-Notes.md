@@ -1,7 +1,7 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
 ## Release 5.17.0 of the Self-Service Portal (SB)
-###
+### Features
 * Enable selection of company information linked to a private MitID (Danish public eID service) for use in the mandatory ID control process during registrant and transfer of domains.
 
 ## Release 5.16.0 of the Self-Service Portal (SB)
