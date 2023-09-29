@@ -1,5 +1,12 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
+## Releaase 5.18.0 of the Self-Service Portal (SB)
+* Removed option for current registrant to enter user id of new registrant during domain transfer flow. Instead only entering email address for new registrant will be supported. This is done to ensure that transfer requests are adressed to the intended receiver
+* Allow recipient of domain transfer request to select existing user id matching the email address where the transfer request was received. If no existing user id matches an new user can be created
+* Added user dialog related to end of NemID support October 31, 2023.
+* Improved exception handling during MitID flow
+* Various minor error and layout corrections
+
 ## Release 5.17.0 of the Self-Service Portal (SB)
 ### Features
 * Enable selection of company information linked to a private MitID (Danish public eID service) for use in the mandatory ID control process during registrant and transfer of domains.
