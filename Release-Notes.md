@@ -1,9 +1,9 @@
 These are the release notes for the DK Hostmaster Self-service Portal (SB), they are added here to support the service specification to which they are related.
 
 ## Releaase 5.19.0 of the Self-Service Portal (SB)
-• Enable Danish public organisations and company users to pay with electronic invoicing (OIOUBL) for all operations except domain restore. 
-• Improved validation of EAN-number during user creation and user updates.
-• Various minor error and layout corrections.
+* Enable Danish public organisations and company users to pay with electronic invoicing (OIOUBL) for all operations except domain restore.
+* Improved validation of EAN-number during user creation and user updates.
+* Various minor error and layout corrections.
 
 ## Releaase 5.18.0 of the Self-Service Portal (SB)
 * Removed option for current registrant to enter user id of new registrant during domain transfer flow. Instead only entering email address for new registrant will be supported. This is done to ensure that transfer requests are adressed to the intended receiver
