@@ -186,7 +186,7 @@ A feature and bug fix release
 
 - We have addressed the issue of the expiry dates being dependent on the status of the underlying financial transactions. The expiry dates are now updated only when the period is changed by renewals or cancellations. This addresses the issue on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" listed identified as \#9902
 
-- We have improved the authorization token format. This addresses [the related issue listed on our roadmap](https://github.com/DK-Hostmaster/Roadmap/issues/40). The format and feature has been added to the [Self-service specifcation version 5.2](https://github.com/DK-Hostmaster/sb-service-specification/tree/5.2). Do note the implementation is backwards compatible so already issued and active authorizations are still supported
+- We have improved the authorization token format. This addresses [the related issue listed on our roadmap](https://github.com/Punktum-dk/Roadmap/issues/40). The format and feature has been added to the [Self-service specifcation version 5.2](https://github.com/Punktum-dk/sb-service-specification/tree/5.2). Do note the implementation is backwards compatible so already issued and active authorizations are still supported
 
 - We have corrected an issue where it was possible to specify a change of name servers to inactive name servers
 
@@ -224,7 +224,7 @@ This is a minor bug fix release, it addresses:
 
 - An issue where addition of DSRECORDs would loose the authenticated session and fail. This is listed on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" as \#9943
 
-- Missing error handling for an internal process for change of ownership, initiated by DK Hostmaster
+- Missing error handling for an internal process for change of ownership, initiated by Punktum dk
 
 - Listing of phonenumber on a receipt page for non-Danish users in the change of ownership wizard
 
@@ -281,15 +281,15 @@ This is a bug fix release.
 It addresses an issue where changing the proxy/admin role on a domain name it would fail
 
 ### Self-Service Portal Version 5.0.0
-This major release primarily introduces support for registrar/registrant management model. The article "[New basis for collaboration between registrars and DK Hostmaster](https://www.dk-hostmaster.dk/en/new-basis-collaboration-between-registrars-and-dk-hostmaster)" outlines the overall concept.
+This major release primarily introduces support for registrar/registrant management model. The article "[New basis for collaboration between registrars and Punktum dk](https://www.dk-hostmaster.dk/en/new-basis-collaboration-between-registrars-and-dk-hostmaster)" outlines the overall concept.
 
-Secondarily the release introduces a new process for changing name servers for a domain name registered with the DK Hostmaster registry.
+Secondarily the release introduces a new process for changing name servers for a domain name registered with the Punktum dk registry.
 
 More specific details are listed below.
 
-- New feature to generate an authorization code to authorize a change of registrar, meaning that the registrant and domain name and potential nameservers are transferred to the registrar provided with the authorization information, see the [SB service specification](https://github.com/DK-Hostmaster/sb-service-specification#authorise-change-registrar)
+- New feature to generate an authorization code to authorize a change of registrar, meaning that the registrant and domain name and potential nameservers are transferred to the registrar provided with the authorization information, see the [SB service specification](https://github.com/Punktum-dk/sb-service-specification#authorise-change-registrar)
 
-- New feature to generate an authorization code to authorize a change of name servers, meaning that the registrant, proxy and existing name server administrators can authorize a change of name servers, to be completed by another name server administrator via use of the authorization, see the [SB service specification](https://github.com/DK-Hostmaster/sb-service-specification#authorise-change-name-servers)
+- New feature to generate an authorization code to authorize a change of name servers, meaning that the registrant, proxy and existing name server administrators can authorize a change of name servers, to be completed by another name server administrator via use of the authorization, see the [SB service specification](https://github.com/Punktum-dk/sb-service-specification#authorise-change-name-servers)
 
 - New feature to change the choice of administrative model from registrar managed to registrant managed
 
