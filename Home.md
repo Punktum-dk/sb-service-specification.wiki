@@ -3,10 +3,18 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 5.22.0
+This release contains additional improvements of user contact information administration as well as enchanced login capabilities:
+
+* Ability to log in using Magic Link as an alternative to username and password
+* Addition of direct payment link in invoice email for registrar handled domains
+* Enhanced ID verification, including several improvements to our existing integrations with CPR and CVR registries.
+* Various minor layout and error corrections.
+
 ### Self-Service Portal Version 5.21.0
 This release contains additional improvements of user contact information administration on non-registrar handled users, in order to improve the overall quality of data:
 
-• Validation of EAN (electonic invoicing for Danish users) during contact creation and update.
+* Validation of EAN (electonic invoicing for Danish users) during contact creation and update.
 * Enable graceful locking of user on failed login. Instead of locking the user 24 hours before new login can be completed, the locking period now starts with n minutes and is gradually increased based on number of failed attempts.
 * Added support for DNSSEC algorithms 15 and 16.
 * Various minor layout and error corrections.
