@@ -7,7 +7,7 @@ These are the release notes for the Punktum dk Self-Service Portal. The service 
 This release contains additional improvements of user contact information administration as well as enchanced login capabilities:
 
 * Ability to log in using Magic Link as an alternative to username and password
-* Addition of direct payment link in invoice email for registrar handled domains
+* Addition of direct payment link in invoice email for registrant handled domains
 * Enhanced ID verification, including several improvements to our existing integrations with CPR and CVR registries.
 * Various minor layout and error corrections.
 
