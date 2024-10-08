@@ -3,6 +3,13 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 5.23.0
+This release contains enchanced login capabilities including the option of receiving one-time passwords using mobile text messaging (SMS).
+
+• Ability to disable login via username/password if eID-solution (MitID) is associated with user account.
+• Selection of preferred payment method during payer role acceptance flow.
+• Various minor layout and error corrections.
+
 ### Self-Service Portal Version 5.22.0
 This release contains additional improvements of user contact information administration as well as enchanced login capabilities:
 
