@@ -3,6 +3,9 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 5.24.0
+This release removes fee for change of ownership on domain.
+
 ### Self-Service Portal Version 5.23.0
 This release contains enchanced login capabilities including the option of receiving one-time passwords using mobile text messaging (SMS).
 
