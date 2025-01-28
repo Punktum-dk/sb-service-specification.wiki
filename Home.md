@@ -3,6 +3,14 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 5.25.0
+* General improvements to credit card subscription workflow.
+* Improvements to magic link workflow.
+* Improvements to invoice payment workflow.
+* Improvements to risk assessment workflow during change of ownership workflow.
+* Fixed error in nameserver registration workflow.
+* Various minor bug fixes and performance improvements.  
+
 ### Self-Service Portal Version 5.24.0
 This release removes fee for change of ownership on domain.
 
