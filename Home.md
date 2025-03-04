@@ -3,6 +3,13 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 5.26.0
+* When domain is re-activated after suspension and payment of re-activate fee has been received, the registrant is required to accept the re-accivation with 14 days. Is this doesn't happen, the domain is suspended again. With this release additional re-accivation of the re-suspended domain is not subject to further er-activation fees.
+* When e-Invoice (OIOUBL) is selected at payment method, invoices can no longer be paid manually.
+* Due to a very low usage of the EU eiDAS login, this feature is disabled.
+* Improvements to integration with EU VIES for validation on non-Danish VAT-numbers.
+* Various minor bug fixes and performance improvements.  
+
 ### Self-Service Portal Version 5.25.0
 * General improvements to credit card subscription workflow.
 * Improvements to magic link workflow.
@@ -17,9 +24,9 @@ This release removes fee for change of ownership on domain.
 ### Self-Service Portal Version 5.23.0
 This release contains enchanced login capabilities including the option of receiving one-time passwords using mobile text messaging (SMS).
 
-• Ability to disable login via username/password if eID-solution (MitID) is associated with user account.
-• Selection of preferred payment method during payer role acceptance flow.
-• Various minor layout and error corrections.
+* Ability to disable login via username/password if eID-solution (MitID) is associated with user account.
+* Selection of preferred payment method during payer role acceptance flow.
+* Various minor layout and error corrections.
 
 ### Self-Service Portal Version 5.22.0
 This release contains additional improvements of user contact information administration as well as enchanced login capabilities:
