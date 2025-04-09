@@ -3,6 +3,10 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 5.27.0
+* Improvements to VID (Very Important Domain) workflow.
+* Various minor bug fixes and performance improvements.
+
 ### Self-Service Portal Version 5.26.0
 * When domain is re-activated after suspension and payment of re-activate fee has been received, the registrant is required to accept the re-accivation with 14 days. Is this doesn't happen, the domain is suspended again. With this release additional re-accivation of the re-suspended domain is not subject to further er-activation fees.
 * When e-Invoice (OIOUBL) is selected at payment method, invoices can no longer be paid manually.
