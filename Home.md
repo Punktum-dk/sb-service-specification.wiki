@@ -4,6 +4,7 @@
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
 ### Self-Service Portal Version 6.0.0
+#### Release Date: 21-08-2025
 Migration to a new and improved infrastructure. This upgrade represents a major step forward in ensuring the long-term reliability and scalability of our platform.
 
 The new infrastructure will deliver several key benefits:
