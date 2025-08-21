@@ -3,6 +3,19 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 6.0.0
+Migration to a new and improved infrastructure. This upgrade represents a major step forward in ensuring the long-term reliability and scalability of our platform.
+
+The new infrastructure will deliver several key benefits:
+
+* Faster turnaround time for new features and bug fixes
+* Improved maintainability, making updates and enhancements easier to deliver
+* A more robust and modern foundation to support upcoming functionality
+
+This migration is part of our ongoing efforts to improve performance, stability, and customer experience. Future releases will build on this foundation, enabling us to respond more quickly to your needs while continuing to enhance the service.
+
+This release also contains a number of minor bug fixes and performance improvements.
+
 ### Self-Service Portal Version 5.27.0
 * Improvements to VID (Very Important Domain) workflow.
 * Various minor bug fixes and performance improvements.
