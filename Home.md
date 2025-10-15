@@ -3,6 +3,13 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 6.1.0
+#### Release Date: 16-10-2025
+#### Features
+* Allow usage of REG-handle as proxy and name server manager
+#### Bug Fixes
+* Minor error and layout corrections
+
 ### Self-Service Portal Version 6.0.0
 #### Release Date: 21-08-2025
 Migration to a new and improved infrastructure. This upgrade represents a major step forward in ensuring the long-term reliability and scalability of our platform.
