@@ -3,6 +3,18 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 6.4.0
+#### Release Date: 14-01-2026
+#### Features
+* Upgraded and modified flows for registry delegated contact verification
+#### Bug Fixes
+* Minor error and layout corrections
+
+### Self-Service Portal Version 6.3.0
+#### Release Date: 06-01-2026
+#### Features
+* Addition of internal GDPR related functionality
+
 ### Self-Service Portal Version 6.2.0
 #### Release Date: 13-11-2025
 #### Features
