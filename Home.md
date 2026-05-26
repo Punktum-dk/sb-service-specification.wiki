@@ -3,6 +3,55 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 6.9.0
+#### Release Date: 26-05-2026
+#### Features
+* Updates to BetalingsService integration
+* Info boxes and additional help regarding transition to regitrar management
+#### Bug Fixes
+* Fixed issues related to ID validation workflow
+* Minor error and layout corrections
+
+### Self-Service Portal Version 6.8.0
+#### Release Date: 05-05-2026
+#### Features
+* Allow registrar handled uses access to profile information when completing ID validation flow
+* Enable user to specify public e-mail
+#### Bug Fixes
+* Minor error and layout corrections
+
+### Self-Service Portal Version 6.7.0
+#### Release Date: 11-03-2026
+#### Features
+* Pre-release of feature changes related to new administration model
+#### Bug Fixes
+* Minor error and layout corrections
+
+### Self-Service Portal Version 6.6.0
+#### Release Date: 25-02-2026
+#### Features
+* Remove new sign-ups for Very Import Domain (VID) service
+#### Bug Fixes
+* None
+
+### Self-Service Portal Version 6.5.0
+#### Release Date: 18-02-2026
+#### Features
+* NIS2 related features
+* Removal of outdated DNSSEC algoritms
+#### Bug Fixes
+* Minor error and layout corrections
+
+### Self-Service Portal Version 6.4.2
+#### Release Date: 20-01-2026
+#### Bug Fixes
+* Error corrections to newly released NIS2 features
+
+### Self-Service Portal Version 6.4.1
+#### Release Date: 16-01-2026
+#### Bug Fixes
+* Error corrections to newly released NIS2 features
+
 ### Self-Service Portal Version 6.4.0
 #### Release Date: 14-01-2026
 #### Features
