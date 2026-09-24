@@ -3,6 +3,15 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 6.15.0
+#### Release Date: 24-09-2026 10:00 CEST
+#### Features
+* Link to change name servers is only shown to users with the privilege to request a name server change for the domain
+* The authorisation code is now written as "AuthID" throughout the portal
+#### Bug Fixes
+* Reminder e-mails for ID control by e-mail now include the link to the data check page
+* Login links in e-mails are no longer used up when an automated e-mail security service opens them
+
 ### Self-Service Portal Version 6.9.0
 #### Release Date: 26-05-2026
 #### Features
