@@ -12,6 +12,35 @@ These are the release notes for the Punktum dk Self-Service Portal. The service 
 * Reminder e-mails for ID control by e-mail now include the link to the data check page
 * Login links in e-mails are no longer used up when an automated e-mail security service opens them
 
+### Self-Service Portal Version 6.14.0
+#### Release Date: 17-08-2026
+#### Features
+* Invoices can be sent to e-Boks without a separate sign-up at e-Boks, for users with a Danish or Greenlandic address that is verified against public registers
+* Security improvements to login sessions
+  - Login sessions now expire after 7 days
+
+### Self-Service Portal Version 6.13.0
+#### Release Date: 07-07-2026
+#### Bug Fixes
+* Clear error message when trying to change registrar for a domain name that is being deleted
+
+### Self-Service Portal Version 6.12.0
+#### Release Date: 01-07-2026
+#### Features
+* Fast track transfer to registrar management
+  - The user can choose a registrar from a list, with search, filters and prices
+
+### Self-Service Portal Version 6.11.0
+#### Release Date: 10-06-2026
+#### Features
+* New box on the login page to start a transfer to registrar management or a change of registrar
+  - The user enters the domain name and receives a login link by e-mail
+
+### Self-Service Portal Version 6.10.0
+#### Release Date: 08-06-2026
+#### Features
+* New information on the login page and the domain list about the transition to registrar management
+
 ### Self-Service Portal Version 6.9.0
 #### Release Date: 26-05-2026
 #### Features
