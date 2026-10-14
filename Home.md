@@ -3,6 +3,22 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 6.18.0
+#### Release Date: 13-10-2026
+#### Features
+* New address search for Danish addresses when creating a user, signing up for the waiting list, editing the profile and completing the ID check
+
+### Self-Service Portal Version 6.17.0
+#### Release Date: 08-10-2026
+#### Features
+* Fast track transfer to registrar management now includes the user's ID validation status in the data sent to the chosen registrar
+#### Bug Fixes
+* Registrars without a country are shown correctly in the fast track registrar list
+
+### Self-Service Portal Version 6.16.0
+#### Release Date: 30-09-2026
+Minor bug fixes and improvements.
+
 ### Self-Service Portal Version 6.15.0
 #### Release Date: 24-09-2026 10:00 CEST
 #### Features
