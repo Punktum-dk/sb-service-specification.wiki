@@ -3,6 +3,17 @@
 ## Release Notes
 These are the release notes for the Punktum dk Self-Service Portal. The service specification can be found here: https://github.com/Punktum-dk/sb-service-specification
 
+### Self-Service Portal Version 6.19.0
+#### Release Date: 23-10-2026 14:00 CEST
+#### Features
+* Warning against scammers on the login page
+#### Bug Fixes
+* Error when opening the ID check link, if the link had already been opened by e.g. a browser extension or a virus scanner
+* Postcode and city were not shown when completing the ID check for users locked to the CPR register
+* No error message for an invalid or incomplete address on "Confirm your contact details"
+* Reminder e-mails for ID check by MitID now always include the link to the ID check
+* The MitID ID check no longer completes when the lookup in the CPR register fails
+
 ### Self-Service Portal Version 6.18.0
 #### Release Date: 13-10-2026
 #### Features
